@@ -1,17 +1,45 @@
 # Commentail documentation
 
-**Self-hosted comments for Wagtail CMS.** Add moderated discussions to Wagtail Pages and registered Django models using your site's accounts, templates and styles.
+**Self-hosted comments for Wagtail CMS.** Add moderated discussions to Wagtail
+Pages and registered Django models using your site's accounts, templates and styles.
 
-> **0.1.0 compatibility:** Wagtail >=7.4.3,<7.5 · Django 5.2 · Python 3.12–3.14. Wagtail 8.0 is outside this release. PyPI publication is pending.
+> **0.1.0 compatibility:** Wagtail >=7.4.3,<7.5 · Django 5.2 · Python 3.12–3.14.
+> Wagtail 8.0 is outside this release. PyPI publication is pending.
 
-## Start here
+## Find your guide
 
-Install the package in your Wagtail project's virtual environment, add `commentail` and `wagtail.contrib.settings`, register Commentail URLs before Wagtail's catch-all, run migrations and add `{% commentail page %}` in the article template. Configure SMTP and schedule `python manage.py process_commentail` once per minute before accepting guest submissions.
+| Your task | Guide |
+| --- | --- |
+| Connect a Wagtail site | [Installation](Installation) |
+| Choose site/page behavior and Python options | [Configuration](Configuration) |
+| Review messages and delegate access | [Moderation](Moderation) |
+| Maintain word rules in bulk | [Rules and CSV](Rules-and-CSV) |
+| Understand guest verification | [Guest comments](Guest-comments) |
+| Understand threads and edit restrictions | [Replies and editing](Replies-and-editing) |
+| Deliver email and schedule cleanup | [Email and worker](Email-and-worker) |
+| Match the host theme | [Styling](Styling) |
+| Replace markup and email layouts | [Templates](Templates) |
+| Supply avatars, names or CAPTCHA | [Callbacks](Callbacks) |
+| Add comments to other Django models | [Object adapters](Object-adapters) |
+| Understand access and stored data | [Security and privacy](Security-and-privacy) |
+| Prepare a deployment | [Deployment](Deployment) |
+| Diagnose a problem | [Troubleshooting](Troubleshooting) |
+| Run the example and tests | [Example and testing](Example-and-testing) |
+| Read release scope | [Release 0.1.0](Release-0.1.0) |
+| Support development | [Support](Support) |
 
-The default moderation policy is **Review all**. Existing site accounts can comment; guests verify their email before moderation. The interface uses plain text, server-rendered HTML and optional progressive JavaScript. English and Russian UI are included.
+## Recommended first run
 
-## Guides
+1. Complete Installation on a test site.
+2. Start with **Review all**, the default moderation policy.
+3. Configure SMTP and schedule the worker before enabling guests.
+4. Exercise publication, a reply and an eligible edit.
+5. Adapt the theme and assign site-scoped moderator rights.
 
-[Installation](Installation) · [Configuration](Configuration) · [Moderation](Moderation) · [Styling](Styling) · [Troubleshooting](Troubleshooting)
+Plain text, server-rendered HTML and progressive JavaScript keep integration
+independent of a frontend framework. English and Russian UI are included.
+No external comments platform, Redis, Celery or CDN is required.
 
-[Source and issue tracker](https://github.com/hardcodd/Commentail) · [Support development](https://pay.cloudtips.ru/p/f92ee349)
+---
+
+[Documentation home](Home) · [Installation →](Installation)
