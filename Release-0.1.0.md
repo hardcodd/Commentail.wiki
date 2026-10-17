@@ -30,7 +30,7 @@ contains runtime/metadata; source additionally includes tests, example and guide
 No separate REST API, rich-text/Markdown editor, uploads, likes, reports or live
 updates. Moderators cannot alter author text. SMTP uncertainty can duplicate mail;
 inbox delivery depends on the provider. Selected accessibility/browser checks are
-not an exhaustive certification. Microdata and JSON-LD are not included in 0.1.0.
+not an exhaustive certification. Microdata and JSON-LD are not yet implemented in this candidate.
 
 ---
 
