@@ -10,6 +10,7 @@
 - [Email and worker](Email-and-worker)
 - [Styling](Styling)
 - [Templates](Templates)
+- [Structured data](Structured-data)
 - [Callbacks](Callbacks)
 - [Object adapters](Object-adapters)
 - [Security and privacy](Security-and-privacy)

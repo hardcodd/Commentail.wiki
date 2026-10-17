@@ -19,6 +19,7 @@ Pages and registered Django models using your site's accounts, templates and sty
 | Deliver email and schedule cleanup | [Email and worker](Email-and-worker) |
 | Match the host theme | [Styling](Styling) |
 | Replace markup and email layouts | [Templates](Templates) |
+| Describe published comments to search engines | [Structured data](Structured-data) |
 | Supply avatars, names or CAPTCHA | [Callbacks](Callbacks) |
 | Add comments to other Django models | [Object adapters](Object-adapters) |
 | Understand access and stored data | [Security and privacy](Security-and-privacy) |
