@@ -1,4 +1,4 @@
-## Commentail 0.1.0
+## Commentail
 
 - [Home](Home)
 - [Installation](Installation)
@@ -18,4 +18,7 @@
 - [Troubleshooting](Troubleshooting)
 - [Example and testing](Example-and-testing)
 - [Release 0.1.0](Release-0.1.0)
+- [Release 0.1.1](Release-0.1.1)
+- [Changelog](Changelog)
+- [Roadmap](Roadmap)
 - [Support](Support)

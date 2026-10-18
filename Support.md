@@ -13,4 +13,4 @@ For setup help or reproducible bugs, use these guides and
 
 ---
 
-[← Release 0.1.0](Release-0.1.0) · [Documentation home](Home)
+[← Release 0.1.1](Release-0.1.1) · [Documentation home](Home)
