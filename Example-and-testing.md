@@ -37,6 +37,8 @@ Keep the framework pair within the [support matrix](Installation).
 
 ```sh
 python -m django test tests --settings=tests.settings
+# Requires GNU gettext tools on PATH; checks every catalog against current sources:
+python tools/check_translations.py
 # Optional development check with Node.js (no npm dependencies):
 node --test tests/test_*.js
 ```
@@ -67,6 +69,10 @@ because of upstream security fixes; the test pin and installed environments use
 
 ## Acceptance boundaries
 
+[Performance](Performance) describes query regressions, the synthetic load
+benchmark and its migration/traffic checks. Functional matrix success alone does
+not establish the capacity of a deployed site.
+
 The suite covers server contracts and JavaScript behavior. The workflow covers
 the 30 combinations above, quality and distributions. Local matrix results are
 separate from hosted CI status; inspect the workflow run for the revision in use.
@@ -79,4 +85,4 @@ customizations and deployment policies need their own acceptance checks.
 
 ---
 
-[← Troubleshooting](Troubleshooting) · [Documentation home](Home) · [Release 0.1.1 →](Release-0.1.1)
+[← Troubleshooting](Troubleshooting) · [Documentation home](Home) · [Release 0.2.0 →](Release-0.2.0)

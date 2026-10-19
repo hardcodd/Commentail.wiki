@@ -3,7 +3,7 @@
 **Self-hosted comments for Wagtail CMS.** Add moderated discussions to Wagtail
 Pages and registered Django models using your site's accounts, templates and styles.
 
-> **0.1.1 Beta:** Wagtail 7.4.3+ / Django 5.2 or 6.0; Wagtail 8.0 / Django 5.2, 6.0 or 6.1; Python 3.12–3.14; file SQLite and PostgreSQL 16.
+> **0.2.0 Beta:** Wagtail 7.4.3+ / Django 5.2 or 6.0; Wagtail 8.0 / Django 5.2, 6.0 or 6.1; Python 3.12–3.14; file SQLite and PostgreSQL 16.
 > Published 0.1.0 retains Wagtail >=7.4.3,<7.5 and Django 5.2 support.
 
 ## Find your guide
@@ -19,14 +19,16 @@ Pages and registered Django models using your site's accounts, templates and sty
 | Deliver email and schedule cleanup | [Email and worker](Email-and-worker) |
 | Match the host theme | [Styling](Styling) |
 | Replace markup and email layouts | [Templates](Templates) |
+| Show recent comments with custom markup | [Recent comments](Recent-comments) |
 | Describe published comments to search engines | [Structured data](Structured-data) |
 | Supply avatars, names or CAPTCHA | [Callbacks](Callbacks) |
 | Add comments to other Django models | [Object adapters](Object-adapters) |
 | Understand access and stored data | [Security and privacy](Security-and-privacy) |
 | Prepare a deployment | [Deployment](Deployment) |
+| Understand query costs and run load checks | [Performance](Performance) |
 | Diagnose a problem | [Troubleshooting](Troubleshooting) |
 | Run the example and tests | [Example and testing](Example-and-testing) |
-| Read the current release scope | [Release 0.1.1](Release-0.1.1) |
+| Read the current release scope | [Release 0.2.0](Release-0.2.0) |
 | Compare versions | [Changelog](Changelog) |
 | See planned work | [Roadmap](Roadmap) |
 | Read the initial release scope | [Release 0.1.0](Release-0.1.0) |
@@ -41,7 +43,9 @@ Pages and registered Django models using your site's accounts, templates and sty
 5. Adapt the theme and assign site-scoped moderator rights.
 
 Plain text, server-rendered HTML and progressive JavaScript keep integration
-independent of a frontend framework. English and Russian UI are included.
+independent of a frontend framework. Version 0.2.0 includes English, Russian,
+German, French, Spanish and Brazilian Portuguese across the UI, moderation and
+emails; see [Languages](Configuration#languages).
 No external comments platform, Redis, Celery or CDN is required.
 
 ---

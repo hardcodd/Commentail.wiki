@@ -3,6 +3,60 @@
 Each release records changes relative to the previous version. Upgrade notes
 describe changes that an existing installation needs to review.
 
+## [0.2.0] — 2026-10-19 · Beta
+
+Changes from **0.1.1 → 0.2.0**.
+
+### Added
+
+- `commentail_recent` template tag for latest published comments with a limit,
+  exact Page filter, optional replies and host-owned markup. Selection enforces
+  visitor access, Site isolation and hidden-discussion settings; results contain
+  plain presentation fields and comment permalinks without private model data.
+
+- Grouped Comments settings in the Wagtail Page editor, with site inheritance
+  and existing save/publication behavior preserved.
+- Russian README included in the source distribution.
+
+- Minimal HTML emails for all five notification types, with host Site names,
+  explanatory copy, labelled action links and equivalent plain text in all six
+  supported languages. Revision decisions have distinct subjects and explanations.
+
+- German (`de`), French (`fr`), Spanish (`es`) and Brazilian Portuguese (`pt-br`)
+  translations for public forms, validation/action messages, moderation/settings,
+  delivery screens and all five notification email types, including revision decisions.
+- Source-coverage and compiled-catalog checks for every shipped locale, plus
+  regression checks for recipient-language mail delivery and English fallback.
+
+### Fixed
+
+- Bounded and indexed recent-comment reads, batched Page access checks and reused
+  target URLs. Discussion rendering groups reply counts and avoids per-comment
+  target/settings/revision queries; moderation totals use a shared aggregate.
+- Whole-word rule matching avoids a rule-by-text-position scan. Cleanup locks
+  only expired unconfirmed candidates; worker claims preload authors/revisions.
+- The moderation Page filter uses Wagtail's searchable chooser instead of loading
+  every discussion Page into its HTML. Added reproducible synthetic load checks.
+
+- Email copy distinguishes revision approval from public visibility, explains
+  editing cutoff for replies awaiting moderation, and uses contextual action
+  labels without promising new replies in read-only discussions.
+
+- Generated author labels in reply emails use the recipient's saved language,
+  including the generic account name, instead of the mail worker's language.
+
+### Upgrade notes
+
+- Host email overrides keep precedence; review
+  both MIME alternatives and any custom subject/body wording when upgrading.
+- Enable the desired language through the host site's Django language settings;
+  use `pt-br` for Brazilian Portuguese. Commentail's gettext directory is `pt_BR`.
+- Documentation remains in English and Russian.
+- Run migration `0014_reading_indexes` for publication/thread, active CAPTCHA and
+  rate-cleanup indexes, then recollect static files. Index builds may block writes
+  on large tables; SQLite also rebuilds the rate-event table. See
+  [performance and migration guidance](Performance).
+
 ## [0.1.1] — 2026-10-19 · Beta
 
 Changes from **0.1.0 → 0.1.1**.
@@ -58,3 +112,5 @@ See [0.1.0 release notes](Release-0.1.0).
 
 [0.1.1]: https://github.com/hardcodd/Commentail/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/hardcodd/Commentail/releases/tag/v0.1.0
+
+[0.2.0]: https://github.com/hardcodd/Commentail/compare/v0.1.1...v0.2.0
