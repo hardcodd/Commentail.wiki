@@ -3,6 +3,44 @@
 Each release records changes relative to the previous version. Upgrade notes
 describe changes that an existing installation needs to review.
 
+## [1.1.0] — 2026-10-20 · Stable
+
+- Explain failed moderation actions with a translated recovery page and a return
+  link to the same list filters. Changed statuses, permissions and unavailable
+  comments leave the entire bulk action unchanged, including audit and mail jobs.
+
+- Send optional publication notices only after moderator approval of pending
+  comments or author revisions. Immediate publication stays silent for the author;
+  guest confirmation/edit links and reply notifications remain available.
+
+- Keep the permission-aware Management menu on every Commentail admin page.
+  Group settings and group access fields into compact sections with aligned
+  controls, adjacent checkbox labels and inline validation errors.
+
+- Preserve the comment list's search, filters and pagination through comment
+  cards, single moderation and revision decisions, erasure confirmation and mail
+  retries. The card's back link returns to the same selection in each tab.
+
+- Add a selection panel above the comment list with a live count, clear selection,
+  and explanations for unavailable bulk actions. Selection applies to eligible
+  rows on the current page. A cog management menu, grouped advanced filters and
+  action-help popover support keyboard dismissal and reduced-motion preferences.
+  Controls remain available without JavaScript.
+  Refresh static assets when upgrading.
+
+- Highlight staff author names with a colored badge and add a golden crown on
+  super administrators’ avatars, with a distinct golden name badge. Enabled by
+  default; a per-Site switch disables both.
+  Apply migration `0015_sitecommentsettings_highlight_staff` and refresh static
+  assets. Existing template overrides need the new author decorations to show them.
+
+- Require confirmation before single or bulk text erasure, showing the comment
+  count and irreversible-erasure warning, with cancellation that leaves data intact.
+
+- Add bulk hide, restore and permanent text erasure to the comment list,
+  including All statuses, with per-Site permissions and status-aware selection.
+  Invalid batches roll back entirely; successful actions retain list filters.
+
 ## [1.0.0] — 2026-10-19 · Stable
 
 The feature set is frozen at 0.2.0 Beta. This release introduces the documented
@@ -125,3 +163,5 @@ See [0.1.0 release notes](Release-0.1.0).
 
 [1.0.0]: https://github.com/hardcodd/Commentail/compare/v0.2.0...v1.0.0
 [0.2.0]: https://github.com/hardcodd/Commentail/compare/v0.1.1...v0.2.0
+
+[1.1.0]: https://github.com/hardcodd/Commentail/compare/v1.0.0...v1.1.0

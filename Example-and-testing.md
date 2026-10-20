@@ -122,4 +122,4 @@ customizations and deployment policies need their own acceptance checks.
 
 ---
 
-[← Troubleshooting](Troubleshooting) · [Documentation home](Home) · [Release 1.0.0 →](Release-1.0.0)
+[← Troubleshooting](Troubleshooting) · [Documentation home](Home) · [Release 1.1.0 →](Release-1.1.0)
