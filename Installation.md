@@ -2,7 +2,7 @@
 
 ## Requirements and package
 
-| Component | 1.3.1 Stable |
+| Component | 1.3.2 Stable |
 | --- | --- |
 | Python | 3.12, 3.13, 3.14 |
 | Wagtail / Django | 7.4.3+ in 7.4 / Django 5.2 or 6.0; 8.0.x / Django 5.2, 6.0 or 6.1 |
@@ -18,16 +18,16 @@ verification. The published 0.1.0 artifact retains its original bounds:
 In a virtual environment, install the release from PyPI:
 
 ```sh
-python -m pip install commentail==1.3.1
+python -m pip install commentail==1.3.2
 ```
 
 For the PostgreSQL driver use
-`python -m pip install 'commentail[postgres]==1.3.1'`.
+`python -m pip install 'commentail[postgres]==1.3.2'`.
 Alternatively, install a downloaded wheel or extract the source archive and run
 `python -m pip install .` in its root. Your site's `DATABASES` setting still selects
 the actual database.
 For downloaded release archives, verify the supplied checksum before installation.
-See [1.3.1 changes and upgrade notes](Release-1.3.1) and the
+See [1.3.2 changes and upgrade notes](Release-1.3.2) and the
 [version-to-version changelog](Changelog).
 
 The Wagtail 8 CI stacks now select 8.0.1 or a newer patch within 8.0; the
@@ -61,6 +61,11 @@ urlpatterns = [
 ```
 
 ## 3. Database and assets
+
+If the site runs behind nginx, explicitly configure Commentail's
+[`TRUSTED_PROXIES`](Deployment#client-ip-behind-nginx) before opening it to
+visitors. The guide includes a local nginx example and explains how to prevent
+forwarded-IP spoofing. Otherwise visitors can share the proxy's IP quotas.
 
 ```sh
 python manage.py migrate
@@ -104,6 +109,7 @@ Review the notes for your target version and every intervening release:
 
 | Target | Main upgrade considerations |
 | --- | --- |
+| [1.3.2](Release-1.3.2) | Restore translated Site home trees; no new migration over 1.3.1. Earlier installations must also follow the 1.3.1 migration procedure. |
 | [1.3.1](Release-1.3.1) | Irreversible data migration `0018`: stop writers, keep the same key and back up database/key/package. Review form overrides and shared-network issuance quotas. |
 | [1.3.0](Release-1.3.0) | Migrations `0016`/`0017`, refreshed assets and reviewed form/provider overrides. New guest checks are review signals; external CAPTCHA is opt-in. |
 | [1.2.0](Release-1.2.0) | No new Commentail migration over 1.1.0. Refresh assets and review form/CAPTCHA overrides; choose one background schedule. |
@@ -115,6 +121,12 @@ Review the notes for your target version and every intervening release:
 For every upgrade, run `migrate`, `check` and `collectstatic --noinput`, refresh
 cached assets and restart application/background processes through your normal
 deployment procedure. Framework upgrades can require their own migrations.
+
+For sites behind nginx, also review
+[`TRUSTED_PROXIES` and forwarded-header handling](Deployment#client-ip-behind-nginx),
+including existing installations that have never configured them. Verify distinct
+client IPs through the real proxy before resuming traffic; shared proxy quotas
+can otherwise throttle visitors together, including new form/recovery tickets.
 
 Rehearse the upgrade on a restored copy of your site's database before changing
 the live installation. Keep the previous package and exact dependency versions,

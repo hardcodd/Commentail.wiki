@@ -29,6 +29,7 @@
 - [Release 1.2.0](Release-1.2.0)
 - [Release 1.3.0](Release-1.3.0)
 - [Security update 1.3.1](Release-1.3.1)
+- [Translated Site roots 1.3.2](Release-1.3.2)
 - [Changelog](Changelog)
 - [Roadmap](Roadmap)
 - [Support](Support)
