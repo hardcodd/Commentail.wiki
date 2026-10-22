@@ -28,6 +28,7 @@
 - [Release 1.1.0](Release-1.1.0)
 - [Release 1.2.0](Release-1.2.0)
 - [Release 1.3.0](Release-1.3.0)
+- [Security update 1.3.1](Release-1.3.1)
 - [Changelog](Changelog)
 - [Roadmap](Roadmap)
 - [Support](Support)
