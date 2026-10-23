@@ -1,6 +1,9 @@
 ## Commentail
 
 - [Home](Home)
+- [Главная на русском](Home-ru)
+- [Course in English](https://hardcodd.net/en/blog/?series=commentail-tutorials)
+- [Курс на русском](https://hardcodd.net/blog/?series=commentail-tutorials)
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Moderation](Moderation)
