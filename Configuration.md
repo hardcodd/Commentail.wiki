@@ -94,7 +94,11 @@ their issued deadlines when a configured duration changes.
 ## Complete reference
 
 Email transport uses Django's `EMAIL_BACKEND`/`EMAIL_*` and the chosen backend's
-own settings, rather than keys in `COMMENTAIL`; see [email configuration](Email-and-worker).
+own settings by default. Version 1.4.0 adds the separate,
+project-wide `COMMENTAIL_EMAIL` dictionary with `BACKEND`, `OPTIONS` and
+`FROM_EMAIL`; these are not keys in `COMMENTAIL` and have no hostname overrides.
+See the complete [email configuration reference](Email-configuration)
+([на русском](Email-configuration-ru)) and [worker setup](Email-and-worker).
 
 | Key | Default | Meaning |
 | --- | --- | --- |
