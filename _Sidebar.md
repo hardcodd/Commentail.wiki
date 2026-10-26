@@ -35,6 +35,8 @@
 - [Release 1.3.0](Release-1.3.0)
 - [Security update 1.3.1](Release-1.3.1)
 - [Translated Site roots 1.3.2](Release-1.3.2)
+- [Release 1.4.1](Release-1.4.1)
+- [Выпуск 1.4.1 на русском](Release-1.4.1-ru)
 - [Release 1.4.0](Release-1.4.0)
 - [Выпуск 1.4.0 на русском](Release-1.4.0-ru)
 - [Changelog](Changelog)
